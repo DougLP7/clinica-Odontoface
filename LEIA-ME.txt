@@ -13,7 +13,10 @@ O QUE TEM NESTA PASTA
 
 1) GITHUB PAGES (mesma conta das outras LPs)
    Settings > Pages > Source: "Deploy from a branch" > Branch: main / (root) > Save.
-   Em 1 a 2 minutos a LP fica no ar em: https://douglp7.github.io/clinica-Odontoface/
+   Endereço oficial: https://odontofacesalvadorimplante.com.br (domínio no Registro.br)
+   O arquivo CNAME na raiz liga o domínio. DNS no Registro.br: 4 entradas A
+   (185.199.108.153 / .109.153 / .110.153 / .111.153) e CNAME www -> douglp7.github.io.
+   O endereço antigo (douglp7.github.io/clinica-Odontoface) redireciona sozinho.
 
 
 2) ADICIONAR MAIS FOTOS DEPOIS (opcional)
