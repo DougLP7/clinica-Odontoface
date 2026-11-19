@@ -41,7 +41,7 @@ O QUE TEM NESTA PASTA
 4) CONFIGURAR O index.html (bloco CONFIG, perto do final do arquivo)
    - WHATSAPP_NUMBER: já configurado com 55 71 2101-2834
    - APPS_SCRIPT_URL: já configurada com a planilha da Odontoface (passo 3)
-   - GTM_ID: quando o gestor de tráfego enviar, ex.: "GTM-ABC1234" (o GTM carrega sozinho)
+   - Google Tag Manager: container GTM-WVCX7ZWJ instalado no topo do <head> e logo após o <body>
 
 
 5) CONVERSÃO NO GOOGLE ADS (para o gestor de tráfego)
