@@ -3,11 +3,11 @@ LP ODONTOFACE — IMPLANTES DENTÁRIOS (versão final)
 
 O QUE TEM NESTA PASTA
 - index.html ................. a página inteira (design, textos, pop-up, planilha e conversão)
-- assets/img ................. Dr. Geris, logo (branco e azul), imagens 3D dos tratamentos, capas e ícones
+- assets/img ................. Dr. Lissandro (dr-lissandro-*), logo (branco e azul), imagens 3D dos tratamentos, capas e ícones
 - assets/img/sorrisos ........ fotos dos sorrisos (sorriso-01 e 02 são os comparativos e aparecem primeiro)
 - assets/img/rostos .......... fotos de pacientes sorrindo (bloco "As pessoas")
 - assets/img/clinica ......... fotos da clínica (a clinica-01 aparece grande)
-- assets/video ............... depoimento.mp4 (paciente) e dr-geris-1.mp4 (Dr. Geris)
+- assets/video ............... depoimento.mp4 (depoimento do paciente)
 - apps-script-planilha.txt ... código da planilha de leads (Google Sheets)
 
 
