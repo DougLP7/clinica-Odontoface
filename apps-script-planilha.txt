@@ -14,6 +14,10 @@
       -> Clique em Implantar, copie a URL que termina em /exec
          e mande para o Claude (ele liga a planilha na LP).
    (Opcional) Rode  testarLead  para ver um lead de teste aparecer.
+
+   SE O PAINEL MOSTRAR #ERROR!: cole a versão mais nova deste código, salve e rode
+   repararPainel . Ela só refaz o Painel, os gráficos e a formatação.
+   Nenhum lead é apagado ou alterado.
    ===================================================================== */
 
 /* ---------- Identidade da clínica ---------- */
@@ -108,7 +112,11 @@ function doGet() {
 function configurarPlanilha() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   ss.setSpreadsheetTimeZone('America/Bahia');
-  try { ss.setSpreadsheetLocale('pt_BR'); } catch (e) {}
+  // As fórmulas são escritas no padrão americano (vírgula) e a planilha volta
+  // para o padrão brasileiro no final. Em pt_BR o Google lê vírgula como erro.
+  ss.setSpreadsheetLocale('en_US');
+  SpreadsheetApp.flush();
+  try {
   ss.rename('Leads ' + CLINICA + ' · LP Implantes');
 
   var leads = montarLeads_(ss);
@@ -124,7 +132,16 @@ function configurarPlanilha() {
   });
   ss.setActiveSheet(painel);
   SpreadsheetApp.flush();
+  } finally {
+    SpreadsheetApp.flush();
+    ss.setSpreadsheetLocale('pt_BR');
+    SpreadsheetApp.flush();
+  }
 }
+
+// Conserta o painel com #ERROR!. Não apaga nem altera nenhum lead:
+// refaz só a formatação da aba Leads, a aba Dados (escondida) e o Painel.
+function repararPainel() { configurarPlanilha(); }
 
 /* ---------- Aba LEADS ---------- */
 function montarLeads_(ss) {
